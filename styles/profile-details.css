@@ -1,4 +1,9 @@
 /* Profile actions, contact icons, and experience alignment. */
+.cv-name-line { position: relative; display: inline-block; }
+.cv-name-reserve { visibility: hidden; }
+.cv-name-typed { position: absolute; inset-block-start: 0; inset-inline-start: 0; white-space: pre; }
+.cv-name-typed.is-typing { border-inline-end: 2px solid var(--accent); animation: cv-name-caret 620ms steps(1, end) infinite; }
+@keyframes cv-name-caret { 50% { border-color: transparent; } }
 .cv-header { gap: 18px; }
 .cv-header nav { flex: 1; justify-content: center; min-width: 0; gap: clamp(12px, 2vw, 22px); }
 .cv-header nav a:focus-visible,

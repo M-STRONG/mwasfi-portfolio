@@ -61,6 +61,48 @@
     const sectionLabel = (text) => `<div class="cv-label">${t(text)}</div>`;
     const platformNames = (data.platforms || []).flatMap((platform) => (platform.includes(' · ') ? platform.split(' · ') : [platform]));
     const platformGroup = () => `<div class="cv-platform-group">${platformNames.map((platform) => `<span class="cv-platform-item" title="${t(platform)}"><img src="assets/brands/${platformLogos[platform]}" alt="" decoding="async"></span>`).join('')}</div>`;
+    const setupNameTyping = () => {
+      const heading = content.querySelector('.cv-hero h1');
+      const lines = [...(heading?.querySelectorAll('.cv-name-line') || [])];
+      if (!heading || !lines.length) return;
+      const names = [data.hero.firstName, data.hero.lastName];
+      const prefersReducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+      const segmenter = typeof Intl.Segmenter === 'function'
+        ? new Intl.Segmenter(language, { granularity: 'grapheme' })
+        : null;
+      const characters = names.map((name) => segmenter
+        ? [...segmenter.segment(name)].map((part) => part.segment)
+        : Array.from(name));
+      heading.setAttribute('aria-label', names.join(' '));
+
+      if (prefersReducedMotion) {
+        lines.forEach((line, index) => { line.querySelector('.cv-name-typed').textContent = names[index]; });
+        return;
+      }
+
+      let lineIndex = 0;
+      let characterIndex = 0;
+      const typeNext = () => {
+        const line = lines[lineIndex];
+        const typed = line.querySelector('.cv-name-typed');
+        const currentCharacters = characters[lineIndex];
+        if (characterIndex < currentCharacters.length) {
+          typed.textContent += currentCharacters[characterIndex];
+          characterIndex += 1;
+          window.setTimeout(typeNext, 72);
+          return;
+        }
+        typed.classList.remove('is-typing');
+        lineIndex += 1;
+        characterIndex = 0;
+        if (lineIndex < lines.length) {
+          lines[lineIndex].querySelector('.cv-name-typed').classList.add('is-typing');
+          window.setTimeout(typeNext, 140);
+        }
+      };
+      lines[0].querySelector('.cv-name-typed').classList.add('is-typing');
+      window.setTimeout(typeNext, 180);
+    };
     const setupPlatformMarquee = () => {
       const marquee = content.querySelector('.cv-platform-marquee');
       const track = marquee?.querySelector('.cv-platform-track');
@@ -104,7 +146,7 @@
       <section class="cv-hero" id="profile">
         <div class="cv-hero-copy">
           <p class="cv-eyebrow">${t(data.hero.eyebrow)}</p>
-          <h1>${t(data.hero.firstName)}<br><em>${t(data.hero.lastName)}</em></h1>
+          <h1><span class="cv-name-line"><span class="cv-name-reserve" aria-hidden="true">${t(data.hero.firstName)}</span><span class="cv-name-typed" aria-hidden="true"></span></span><br><em><span class="cv-name-line"><span class="cv-name-reserve" aria-hidden="true">${t(data.hero.lastName)}</span><span class="cv-name-typed" aria-hidden="true"></span></span></em></h1>
           <h2>${t(data.role)}</h2>
           <p class="cv-lead">${t(data.hero.summary)}</p>
           <div class="cv-actions">
@@ -224,6 +266,7 @@
         </div>
       </section>`;
 
+    setupNameTyping();
     setupPlatformMarquee();
     const footer = document.querySelector('.cv-footer>span');
     if (footer) footer.textContent = data.footer;
