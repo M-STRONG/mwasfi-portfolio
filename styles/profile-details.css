@@ -623,8 +623,8 @@ html[data-theme="light"] .cv-contact-links a:hover { background: #fff; }
 /* Scroll reveals follow the landing-page motion skill and run once per section. */
 .cv-scroll-reveal {
   opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 450ms cubic-bezier(.22, 1, .36, 1), transform 450ms cubic-bezier(.22, 1, .36, 1);
+  transform: translateY(14px);
+  transition: opacity 680ms cubic-bezier(.22, 1, .36, 1), transform 680ms cubic-bezier(.22, 1, .36, 1);
 }
 .cv-scroll-reveal.is-visible { opacity: 1; transform: translateY(0); }
 @media (prefers-reduced-motion: reduce) {

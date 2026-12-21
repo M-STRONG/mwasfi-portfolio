@@ -89,7 +89,7 @@
         if (characterIndex < currentCharacters.length) {
           typed.textContent += currentCharacters[characterIndex];
           characterIndex += 1;
-          window.setTimeout(typeNext, 72);
+          window.setTimeout(typeNext, 135);
           return;
         }
         typed.classList.remove('is-typing');
