@@ -1,0 +1,226 @@
+{
+  "payment-monitoring": {
+    "en": {
+      "title": "Payment Operations Monitoring",
+      "summary": "Transaction visibility through dashboards, automated reports and operational alerts.",
+      "image": "assets/payment-monitoring-cover.svg",
+      "sections": [
+        {
+          "heading": "The need",
+          "text": "Payment activity can be difficult to follow when information is spread across systems."
+        },
+        {
+          "heading": "My contribution",
+          "text": "Worked on reporting and operational visibility using database queries, Grafana dashboards and n8n alerts."
+        },
+        {
+          "heading": "Outcome",
+          "text": "A clearer view of transaction activity to support operational follow-up."
+        }
+      ]
+    },
+    "ar": {
+      "title": "مراقبة عمليات الدفع",
+      "summary": "تصور أوضح لحركة المعاملات من خلال لوحات وتقارير وتنبيهات تشغيلية.",
+      "image": "assets/payment-monitoring-cover.svg",
+      "sections": [
+        {
+          "heading": "الحاجة",
+          "text": "قد تتوزع معلومات المدفوعات بين الأنظمة، فيصعب تتبعها."
+        },
+        {
+          "heading": "دوري",
+          "text": "العمل على التقارير ولوحات Grafana وتنبيهات n8n."
+        },
+        {
+          "heading": "النتيجة",
+          "text": "رؤية أوضح لحركة المعاملات ومتابعتها التشغيلية."
+        }
+      ]
+    }
+  },
+  "odoo-payment": {
+    "en": {
+      "title": "Odoo Payment Integration",
+      "summary": "Payment links and webhook updates connecting transactions with invoice status.",
+      "image": "assets/odoo-payment-cover.svg",
+      "sections": [
+        {
+          "heading": "The need",
+          "text": "Payment status needed to be reflected clearly in the business system."
+        },
+        {
+          "heading": "My contribution",
+          "text": "Worked on payment links and webhooks connecting payment activity with Odoo invoices."
+        },
+        {
+          "heading": "Outcome",
+          "text": "A connected payment flow with invoice updates in the ERP."
+        }
+      ]
+    },
+    "ar": {
+      "title": "ربط Odoo بالدفع الإلكتروني",
+      "summary": "ربط روابط الدفع بحالة الفواتير عبر Webhooks.",
+      "image": "assets/odoo-payment-cover.svg",
+      "sections": [
+        {
+          "heading": "الحاجة",
+          "text": "إظهار حالة الدفع بوضوح ضمن نظام العمل."
+        },
+        {
+          "heading": "دوري",
+          "text": "ربط روابط الدفع وWebhooks بفواتير Odoo."
+        },
+        {
+          "heading": "النتيجة",
+          "text": "تحديث الفواتير ضمن مسار دفع مترابط."
+        }
+      ]
+    }
+  },
+  "retail-inventory": {
+    "en": {
+      "title": "Government Retail & Inventory",
+      "summary": "An Odoo implementation across 21 facilities, with POS, NFC payments and reporting.",
+      "image": "assets/projects/government-retail-inventory-system.jpg",
+      "sections": [
+        {
+          "heading": "Scope",
+          "text": "A multi-site retail and inventory system."
+        },
+        {
+          "heading": "My contribution",
+          "text": "Supported analysis and implementation across Odoo, POS, payments and reporting."
+        },
+        {
+          "heading": "Coverage",
+          "text": "The project covered 21 facilities."
+        }
+      ]
+    },
+    "ar": {
+      "title": "نظام التجزئة والمخزون الحكومي",
+      "summary": "تنفيذ Odoo يشمل 21 منشأة ونقاط البيع ومدفوعات NFC والتقارير.",
+      "image": "assets/projects/government-retail-inventory-system.jpg",
+      "sections": [
+        {
+          "heading": "النطاق",
+          "text": "نظام للتجزئة والمخزون متعدد المواقع."
+        },
+        {
+          "heading": "دوري",
+          "text": "دعم تحليل الأعمال والتنفيذ عبر Odoo ونقاط البيع والدفع والتقارير."
+        },
+        {
+          "heading": "التغطية",
+          "text": "شمل المشروع 21 منشأة."
+        }
+      ]
+    }
+  },
+  "sooqgate": {
+    "en": {
+      "title": "SooqGate",
+      "summary": "Business analysis and operational support for a digital commerce platform.",
+      "image": "assets/projects/sooqgate-platform.jpg",
+      "sections": [
+        {
+          "heading": "Focus",
+          "text": "A digital marketplace serving merchants across retail categories."
+        },
+        {
+          "heading": "My contribution",
+          "text": "Business analysis, platform operations, merchant onboarding and payment integration."
+        },
+        {
+          "heading": "Go-to-market",
+          "text": "Led an 8-person telesales campaign that contacted 5,000+ leads and reached 1,500 subscribers across multiple services."
+        }
+      ]
+    },
+    "ar": {
+      "title": "SooqGate",
+      "summary": "تحليل أعمال ودعم تشغيلي لمنصة تجارة إلكترونية.",
+      "image": "assets/projects/sooqgate-platform.jpg",
+      "sections": [
+        {
+          "heading": "المجال",
+          "text": "منصة تجارة رقمية تخدم تجاراً في قطاعات متنوعة."
+        },
+        {
+          "heading": "دوري",
+          "text": "تحليل الأعمال وتشغيل المنصة وتسجيل التجار وربط المدفوعات."
+        },
+        {
+          "heading": "الوصول إلى السوق",
+          "text": "قدت فريق مبيعات هاتفية من 8 أشخاص؛ تواصلت الحملة مع أكثر من 5,000 عميل محتمل ووصلت إلى 1,500 مشترك عبر خدمات متعددة."
+        }
+      ]
+    }
+  },
+  "doctorgate": {
+    "en": {
+      "title": "DoctorGate",
+      "summary": "Healthcare platform requirements shaped around user and operational needs.",
+      "image": "assets/doctorgate-cover.svg",
+      "sections": [
+        {
+          "heading": "Focus",
+          "text": "A digital healthcare service based on user and operational needs."
+        },
+        {
+          "heading": "My contribution",
+          "text": "Clarified business requirements and translated needs into system scope."
+        }
+      ]
+    },
+    "ar": {
+      "title": "DoctorGate",
+      "summary": "صياغة متطلبات منصة رعاية صحية وفق احتياجات المستخدمين والتشغيل.",
+      "image": "assets/doctorgate-cover.svg",
+      "sections": [
+        {
+          "heading": "المجال",
+          "text": "خدمة صحية رقمية تراعي احتياجات المستخدمين."
+        },
+        {
+          "heading": "دوري",
+          "text": "توضيح المتطلبات وتحويلها إلى نطاق واضح للنظام."
+        }
+      ]
+    }
+  },
+  "iraq-visa": {
+    "en": {
+      "title": "Iraq Electronic Visa",
+      "summary": "Technical operations support for a public-facing electronic visa platform.",
+      "image": "assets/projects/electronic-visa-platform.jpg",
+      "sections": [
+        {
+          "heading": "Focus",
+          "text": "A public digital service requiring dependable system operations."
+        },
+        {
+          "heading": "My contribution",
+          "text": "Supported technical operations, system updates and issue resolution."
+        }
+      ]
+    },
+    "ar": {
+      "title": "منصة التأشيرة الإلكترونية العراقية",
+      "summary": "دعم التشغيل التقني لمنصة التأشيرة الإلكترونية.",
+      "image": "assets/projects/electronic-visa-platform.jpg",
+      "sections": [
+        {
+          "heading": "المجال",
+          "text": "خدمة رقمية عامة تتطلب استقرار التشغيل."
+        },
+        {
+          "heading": "دوري",
+          "text": "دعم التشغيل والتحديثات ومعالجة المشاكل."
+        }
+      ]
+    }
+  }
+}

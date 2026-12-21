@@ -1,0 +1,38 @@
+[
+  {
+    "path": "posts/it-support-for-small-business-ar.html",
+    "lang": "ar",
+    "title": "ما الذي تحتاجه الشركة الصغيرة فعلياً من دعم التقنية؟",
+    "summary": "دعم التقنية مو بس إصلاح جهاز متوقف. الشركة تحتاج مسؤولية واضحة عن الأدوات اللي تساعد فريقها يشتغل كل يوم.",
+    "category": "تشغيل التقنية",
+    "tags": "it",
+    "image": ""
+  },
+  {
+    "path": "posts/it-support-for-small-business.html",
+    "lang": "en",
+    "title": "What a small business actually needs from IT support",
+    "summary": "IT support is more than fixing a laptop when it stops working. A small business needs clear ownership of the tools that let people work every day.",
+    "category": "IT Operations",
+    "tags": "it",
+    "image": ""
+  },
+  {
+    "path": "posts/where-to-start-digital-transformation-ar.html",
+    "lang": "ar",
+    "title": "منين نبدأ إذا الشغل بعده يدوي؟",
+    "summary": "التحول الرقمي ممكن يبدأ من تسليم واحد متكرر يبطئ الفريق، مو شرط يبدأ بمنصة كبيرة.",
+    "category": "التحول الرقمي",
+    "tags": "transformation",
+    "image": ""
+  },
+  {
+    "path": "posts/where-to-start-digital-transformation.html",
+    "lang": "en",
+    "title": "Where to start when work is still manual",
+    "summary": "Digital transformation does not need to begin with a large platform. It can begin with one repeated handoff that slows the team down.",
+    "category": "Digital Transformation",
+    "tags": "transformation",
+    "image": ""
+  }
+]

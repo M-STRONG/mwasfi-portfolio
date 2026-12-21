@@ -1,0 +1,179 @@
+{
+  "name": "Mohammed Wasfi",
+  "role": "Senior Systems Solutions",
+  "hero": {
+    "eyebrow": "IT MANAGEMENT · BUSINESS ANALYSIS · SYSTEMS INTEGRATION",
+    "firstName": "Mohammed",
+    "lastName": "Wasfi",
+    "summary": "I connect business needs with dependable IT and practical systems.",
+    "location": "Baghdad, Iraq · Open to remote projects and contracts",
+    "download": "Download CV",
+    "linkedin": "LinkedIn"
+  },
+  "sections": {
+    "profile": "01 / PROFILE",
+    "skills": "02 / EXPERTISE",
+    "experience": "03 / EXPERIENCE",
+    "projects": "04 / SELECTED PROJECTS",
+    "education": "05 / EDUCATION",
+    "contact": "06 / CONTACT",
+    "platforms": "PLATFORMS & TOOLS"
+  },
+  "profile": {
+    "title": "IT operations, understood in business context.",
+    "text": "I align IT operations and business systems with how teams work.",
+    "languages": "Languages",
+    "languageLine": "Arabic · English",
+    "focus": [
+      {
+        "title": "IT Operations",
+        "text": "Dependable technology for everyday work."
+      },
+      {
+        "title": "Business Analysis",
+        "text": "Clear requirements shaped around business needs."
+      },
+      {
+        "title": "Systems Integration",
+        "text": "ERP, payments and connected workflows."
+      }
+    ]
+  },
+  "experience": [
+    {
+      "date": "Mar 2026 — Aug 2026",
+      "meta": "Contract · Hybrid",
+      "title": "Information Technology Consultant",
+      "company": "Salt & Associates",
+      "highlights": [
+        "Managed day-to-day IT operations, covering user support, devices and business software.",
+        "Sourced and procured equipment, and provided HR and digital document archiving systems for internal operations."
+      ]
+    },
+    {
+      "date": "Aug 2025 — Jun 2026",
+      "meta": "Promoted from IT Specialist",
+      "title": "Senior Systems Solutions",
+      "company": "SWITCH",
+      "highlights": [
+        "Translated business needs for SooqGate and DoctorGate into clear system requirements.",
+        "Integrated payment gateways and ECR with POS, deployed Odoo on AWS with Docker, and automated workflows with Python.",
+        "Led an 8-person telesales team in a multi-service campaign that contacted 5,000+ leads and reached 1,500 subscribers."
+      ]
+    },
+    {
+      "date": "Dec 2024 — Aug 2025",
+      "title": "IT Specialist",
+      "company": "SWITCH",
+      "highlights": [
+        "Managed Microsoft 365 accounts, company email, licensing and service renewals for 150+ employees.",
+        "Administered Windows Server, Cisco and FortiGate network services, and scheduled backups.",
+        "Led internal IT support and maintained employee devices, Kyocera printers and POS systems."
+      ]
+    },
+    {
+      "date": "Jan 2024 — Dec 2024",
+      "title": "IT Engineer",
+      "company": "Scopesky",
+      "highlights": [
+        "Supported users with workstations, operating systems and business applications.",
+        "Installed and configured computer equipment and software for day-to-day operations.",
+        "Assisted with network setup and resolved connectivity and hardware issues."
+      ]
+    },
+    {
+      "date": "Mar 2023 — Dec 2023",
+      "title": "Web Development Intern",
+      "company": "NASS AL-IRAQ HOLDING",
+      "highlights": [
+        "Contributed to government digital projects, including the Digital Social Security Guarantee and Optional Guarantee platforms.",
+        "Provided technical support and followed up on platform updates and operational issues.",
+        "Completed practical web development training in HTML, CSS, JavaScript, PHP and MySQL."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "payment-monitoring",
+      "tag": "PAYMENTS · MONITORING",
+      "title": "Payment Operations Monitoring",
+      "text": "Transaction visibility using database reporting, Grafana dashboards and n8n alerts."
+    },
+    {
+      "id": "odoo-payment",
+      "tag": "ERP · INTEGRATION",
+      "title": "Odoo Payment Integration",
+      "text": "Payment links and webhook updates for invoices and checkout transactions."
+    },
+    {
+      "id": "retail-inventory",
+      "tag": "RETAIL · ODOO",
+      "title": "Government Retail & Inventory",
+      "text": "Odoo project covering 21 facilities with POS, NFC payments and operational reporting."
+    },
+    {
+      "id": "sooqgate",
+      "tag": "E-COMMERCE · BUSINESS ANALYSIS",
+      "title": "SooqGate",
+      "text": "Business analysis, platform operations, merchant onboarding and payment support."
+    },
+    {
+      "id": "doctorgate",
+      "tag": "HEALTHCARE · BUSINESS ANALYSIS",
+      "title": "DoctorGate",
+      "text": "Business needs translated into clear system requirements."
+    },
+    {
+      "id": "iraq-visa",
+      "tag": "PUBLIC SERVICES · IT OPERATIONS",
+      "title": "Iraq Electronic Visa",
+      "text": "Technical support, system updates and operational issue resolution."
+    }
+  ],
+  "education": {
+    "institution": "University of Information Technology and Communications",
+    "degree": "College of Biomedical Informatics",
+    "years": "2019–2023"
+  },
+  "contact": {
+    "title": "Get in touch.",
+    "text": "Available for IT roles, systems projects and remote contracts.",
+    "email": "mohammed@mwasfi.com",
+    "phone": "+964 773 050 0554",
+    "whatsappMessage": "Hello Mohammed, I would like to discuss an opportunity.",
+    "linkedin": "Mohammed Wasfi"
+  },
+  "footer": "© 2026 Mohammed Wasfi",
+  "skillGroups": [
+    {
+      "title": "IT & Business Operations",
+      "skills": [
+        "IT Operations Management",
+        "Business Analysis & Requirements",
+        "Digital Transformation",
+        "Stakeholder Management"
+      ]
+    },
+    {
+      "title": "Systems & Solutions Delivery",
+      "skills": [
+        "ERP Implementation",
+        "Payment & Systems Integration",
+        "Workflow & AI Automation",
+        "Technical Project Delivery"
+      ]
+    }
+  ],
+  "platforms": [
+    "Microsoft 365",
+    "Cisco",
+    "FortiGate",
+    "AWS",
+    "Docker",
+    "Odoo",
+    "Python",
+    "n8n",
+    "Grafana",
+    "HTML · CSS · JavaScript · PHP · MySQL"
+  ]
+}

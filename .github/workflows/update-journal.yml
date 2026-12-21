@@ -1,0 +1,42 @@
+name: Update Journal
+
+on:
+  push:
+    paths:
+      - "posts/**/*.html"
+      - ".github/scripts/build_journal_manifest.py"
+      - ".github/scripts/submit_indexnow.py"
+      - ".github/workflows/update-journal.yml"
+      - "scripts/journal.js"
+      - "content/project-details.json"
+      - "blog.html"
+      - "blog-ar.html"
+    branches:
+      - main
+      - master
+
+permissions:
+  contents: write
+
+jobs:
+  update-journal:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out site
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build article list
+        run: python3 .github/scripts/build_journal_manifest.py
+      - name: Publish updated article list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/journal-posts.json sitemap.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Journal article list"
+            git push
+          fi
+      - name: Notify IndexNow
+        continue-on-error: true
+        run: python3 .github/scripts/submit_indexnow.py

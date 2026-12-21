@@ -1,0 +1,55 @@
+# Mohammed Wasfi
+
+> Mohammed Wasfi (محمد وصفي) is a Senior Systems Solutions professional based in Baghdad, Iraq.
+
+## Professional profile
+
+Mohammed connects business needs with dependable IT operations and practical business systems. His work spans organizational IT management, business analysis, systems integration, ERP implementation, payments and workflow automation.
+
+## Areas of work
+
+- IT operations and end-user support for organizations
+- Microsoft 365 accounts, email and licensing
+- Workplace devices, printers, servers, networks and backup operations
+- Business analysis, requirements and stakeholder coordination
+- ERP implementation and business systems integration
+- Payment gateways, ECR and POS integration
+- Workflow automation, dashboards and applied AI automation
+- Remote projects, contracts and IT roles
+
+## Experience
+
+- Salt & Associates — Information Technology Consultant
+- SWITCH — Senior Systems Solutions; previously IT Specialist
+- Scopesky — IT Engineer
+- NASS AL-IRAQ HOLDING — Web Development Intern; contributed to government digital platforms
+
+## Selected work
+
+- Payment Operations Monitoring — transaction reporting, dashboards and operational alerts
+- Odoo Payment Integration — payment links and webhook-based invoice updates
+- Government Retail & Inventory — Odoo, POS, NFC payments and reporting across 21 facilities
+- SooqGate — business analysis, platform operations, merchant onboarding and payments
+- DoctorGate — business requirements and system scope
+- Iraq Electronic Visa — technical operations support
+
+## Languages
+
+- Arabic
+- English
+
+## Pages
+
+- [English profile](https://mwasfi.com/)
+- [Arabic profile](https://mwasfi.com/index-ar.html)
+- [Projects and articles](https://mwasfi.com/blog.html)
+- [المشاريع والمقالات](https://mwasfi.com/blog-ar.html)
+- [LinkedIn](https://www.linkedin.com/in/mohammed-wasfi1/)
+
+## Contact
+
+- Email: mohammed@mwasfi.com
+- Phone / WhatsApp: +964 773 050 0554
+- Location: Baghdad, Iraq
+
+This file is a concise machine-readable profile. The website pages are the primary source for full context.

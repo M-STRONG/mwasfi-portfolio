@@ -1,0 +1,7 @@
+Brand icon sources
+
+Cisco, Fortinet, Docker, Odoo, Python, n8n, Grafana, HTML5, CSS, JavaScript, PHP and MySQL icons are from Simple Icons (CC0): https://github.com/simple-icons/simple-icons
+Microsoft 365 logo: https://commons.wikimedia.org/wiki/File:Microsoft_365_(2022).svg (logo by Microsoft; trademark may apply)
+AWS logo: Amazon's official US Press Center: https://press.aboutamazon.com/logos (trademark may apply)
+
+Logos are used only to identify the platforms and tools listed in Mohammed Wasfi's professional profile. Their respective owners retain their trademarks.

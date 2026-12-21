@@ -1,0 +1,34 @@
+html[data-theme="dark"] .cv-page {
+  --paper: #151918;
+  --surface: #1d2420;
+  --surface-raised: #232c26;
+  --ink: #e5e9e5;
+  --muted: #a5aea8;
+  --line: #303a34;
+  --accent: #a6b9aa;
+  --accent-strong: #d2e36e;
+  --accent-dark: #61786b;
+  color-scheme: dark;
+}
+
+html[data-theme="light"] .cv-page {
+  --paper: #f5f7f3;
+  --surface: #ffffff;
+  --surface-raised: #e9eee9;
+  --ink: #252c28;
+  --muted: #616b64;
+  --line: #dce3dc;
+  --accent: #526b5d;
+  --accent-strong: #526b5d;
+  --accent-dark: #526b5d;
+  color-scheme: light;
+}
+
+html[data-theme="light"] .cv-brand span { border-color: #bcc6bf; color: #506259; }
+html[data-theme="light"] .cv-header nav { color: #616b64; }html[data-theme="light"] .cv-header nav a[aria-current="page"]{ color: #26352c; }@media (hover: hover){html[data-theme="light"] .cv-header nav a:hover,html[data-theme="light"] .cv-secondary:hover{ color: #26352c; }}
+html[data-theme="light"] .cv-download { border-color: #aebbb2; }
+html[data-theme="light"] .cv-secondary { color: #526b5d; }
+html[data-theme="light"] .cv-photo { background: #e9eee9; }
+html[data-theme="light"] .cv-timeline time { color: #40584a; }
+html[data-theme="light"] .cv-timeline h3 span { color: #6c756f; }
+html[data-theme="light"] .cv-project-link>span { color: #526b5d; }

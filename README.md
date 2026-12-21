@@ -48,4 +48,3 @@ Edit `content/en.json` and `content/ar.json`. The matching `index.html` files co
 2. Add the title, summary, language, category and tags in the article metadata, then write the article.
 3. Optionally add a cover image under `posts/images/` and reference it from the article.
 4. Push the article to GitHub. The workflow adds it to the Journal automatically.
-
