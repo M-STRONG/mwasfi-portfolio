@@ -592,13 +592,6 @@ html[data-theme="light"] .cv-contact-links a:hover { background: #fff; }
 .cv-header-whatsapp { -webkit-tap-highlight-color: transparent; }
 
 @media (prefers-reduced-motion: no-preference) {
-  .cv-hero-copy > * { animation: cv-hero-enter 240ms var(--motion-ease-out) both; }
-  .cv-hero-copy > :nth-child(2) { animation-delay: 40ms; }
-  .cv-hero-copy > :nth-child(3) { animation-delay: 80ms; }
-  .cv-hero-copy > :nth-child(4) { animation-delay: 120ms; }
-  .cv-hero-copy > :nth-child(5) { animation-delay: 160ms; }
-  .cv-hero-copy > :nth-child(6) { animation-delay: 200ms; }
-  .cv-photo { animation: cv-hero-enter 240ms var(--motion-ease-out) 40ms both; }
   .cv-header-whatsapp:not(:disabled):active,
   .cv-download:not(:disabled):active,
   .cv-primary:not(:disabled):active,
@@ -617,8 +610,6 @@ html[data-theme="light"] .cv-contact-links a:hover { background: #fff; }
 
 @media (prefers-reduced-motion: reduce) {
   .cv-platform-track { animation-play-state: paused; }
-  .cv-hero-copy > *,
-  .cv-photo { animation: cv-hero-fade 150ms ease-out both; }
   .journal-card,
   .cv-project-link { transition-property: border-color; }
   .cv-linkedin-icon { transition-property: background-color, transform, scale; }
