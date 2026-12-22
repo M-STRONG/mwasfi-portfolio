@@ -106,6 +106,10 @@
     const setupTopologyHero = async () => {
       const hero = content.querySelector('.cv-hero');
       if (!hero || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+      const layer = document.createElement('div');
+      layer.className = 'cv-hero-vanta';
+      layer.setAttribute('aria-hidden', 'true');
+      hero.prepend(layer);
 
       const loadScript = (src, ready) => new Promise((resolve, reject) => {
         if (ready()) return resolve();
@@ -136,19 +140,18 @@
           };
         };
         const effect = window.VANTA.TOPOLOGY({
-          el: hero,
+          el: layer,
           p5: window.p5,
           mouseControls: false,
           touchControls: false,
           gyroControls: false,
           ...getThemeColors(),
         });
-        hero.querySelector('canvas')?.setAttribute('aria-hidden', 'true');
 
         const themeObserver = new MutationObserver(() => {
           const colors = getThemeColors();
           effect.setOptions(colors);
-          const canvas = hero.querySelector('canvas');
+          const canvas = layer.querySelector('canvas');
           if (canvas) canvas.style.backgroundColor = `#${colors.backgroundColor.toString(16).padStart(6, '0')}`;
         });
         themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });

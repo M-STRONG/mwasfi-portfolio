@@ -6,7 +6,8 @@
 @keyframes cv-name-caret { 50% { border-color: transparent; } }
 .cv-hero { position: relative; isolation: isolate; }
 .cv-hero > *, .cv-hero-copy > * { position: relative; z-index: 1; }
-.cv-hero canvas { position: absolute !important; z-index: 0 !important; inset: 0; width: 100% !important; height: 100% !important; opacity: .32; pointer-events: none; }
+.cv-hero > .cv-hero-vanta { position: absolute; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; }
+.cv-hero-vanta canvas { position: absolute !important; z-index: 0 !important; inset: 0; width: 100% !important; height: 100% !important; opacity: .14; pointer-events: none; }
 .cv-header { gap: 18px; }
 .cv-header nav { flex: 1; justify-content: center; min-width: 0; gap: clamp(12px, 2vw, 22px); }
 .cv-header nav a:focus-visible,
