@@ -5,9 +5,12 @@
 .cv-name-typed.is-typing { border-inline-end: 2px solid var(--accent); animation: cv-name-caret 620ms steps(1, end) infinite; }
 @keyframes cv-name-caret { 50% { border-color: transparent; } }
 .cv-hero { position: relative; isolation: isolate; }
+.cv-hero::before { content: ""; position: absolute; z-index: 0; inset: 0; background: linear-gradient(132deg, var(--paper), var(--surface), var(--surface-raised), var(--paper)); background-size: 400% 400%; opacity: .52; pointer-events: none; animation: cv-hero-gradient 15s ease infinite; }
+@keyframes cv-hero-gradient {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
 .cv-hero > *, .cv-hero-copy > * { position: relative; z-index: 1; }
-.cv-hero > .cv-hero-vanta { position: absolute; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; }
-.cv-hero-vanta canvas { position: absolute !important; z-index: 0 !important; inset: 0; width: 100% !important; height: 100% !important; opacity: .14; pointer-events: none; }
 .cv-header { gap: 18px; }
 .cv-header nav { flex: 1; justify-content: center; min-width: 0; gap: clamp(12px, 2vw, 22px); }
 .cv-header nav a:focus-visible,
@@ -634,5 +637,6 @@ html[data-theme="light"] .cv-contact-links a:hover { background: #fff; }
 @media (prefers-reduced-motion: reduce) {
   .cv-scroll-reveal { transform: none; transition: opacity 180ms cubic-bezier(.22, 1, .36, 1); }
   .cv-scroll-reveal.is-visible { opacity: 1; transform: none; }
+  .cv-hero::before { animation: none; background-position: 0% 50%; }
 }
 
