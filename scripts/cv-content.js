@@ -103,6 +103,63 @@
       lines[0].querySelector('.cv-name-typed').classList.add('is-typing');
       window.setTimeout(typeNext, 180);
     };
+    const setupTopologyHero = async () => {
+      const hero = content.querySelector('.cv-hero');
+      if (!hero || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+
+      const loadScript = (src, ready) => new Promise((resolve, reject) => {
+        if (ready()) return resolve();
+        const script = document.createElement('script');
+        script.src = src;
+        script.async = true;
+        script.onload = resolve;
+        script.onerror = reject;
+        document.head.append(script);
+      });
+
+      try {
+        await loadScript('https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.1.9/p5.min.js', () => Boolean(window.p5));
+        await loadScript('https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.topology.min.js', () => Boolean(window.VANTA?.TOPOLOGY));
+        if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+
+        const parseHex = (value, fallback) => {
+          const hex = value.trim().match(/^#([\da-f]{3}|[\da-f]{6})$/i)?.[1];
+          if (!hex) return fallback;
+          const expanded = hex.length === 3 ? hex.split('').map((part) => part + part).join('') : hex;
+          return Number.parseInt(expanded, 16);
+        };
+        const getThemeColors = () => {
+          const style = getComputedStyle(hero);
+          return {
+            color: parseHex(style.getPropertyValue('--accent'), 0x71877b),
+            backgroundColor: parseHex(style.getPropertyValue('--paper'), 0x151918),
+          };
+        };
+        const effect = window.VANTA.TOPOLOGY({
+          el: hero,
+          p5: window.p5,
+          mouseControls: false,
+          touchControls: false,
+          gyroControls: false,
+          ...getThemeColors(),
+        });
+        hero.querySelector('canvas')?.setAttribute('aria-hidden', 'true');
+
+        const themeObserver = new MutationObserver(() => {
+          const colors = getThemeColors();
+          effect.setOptions(colors);
+          const canvas = hero.querySelector('canvas');
+          if (canvas) canvas.style.backgroundColor = `#${colors.backgroundColor.toString(16).padStart(6, '0')}`;
+        });
+        themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+        window.addEventListener('pagehide', () => {
+          themeObserver.disconnect();
+          effect.destroy();
+        }, { once: true });
+      } catch {
+        // Keep the existing hero layout and static colors if canvas or the Vanta CDN is unavailable.
+      }
+    };
     const setupPlatformMarquee = () => {
       const marquee = content.querySelector('.cv-platform-marquee');
       const track = marquee?.querySelector('.cv-platform-track');
@@ -267,6 +324,7 @@
       </section>`;
 
     setupNameTyping();
+    setupTopologyHero();
     setupPlatformMarquee();
     const footer = document.querySelector('.cv-footer>span');
     if (footer) footer.textContent = data.footer;
