@@ -4,6 +4,9 @@
   const selector = [
     '#cv-content > .cv-section',
     '#cv-content > .cv-contact',
+    '.cv-profile-focus article',
+    '.cv-timeline article',
+    '.cv-project-link',
     '.journal-wrap > .journal-intro',
     '.journal-wrap > .journal-controls',
     '.journal-grid > .journal-card',
