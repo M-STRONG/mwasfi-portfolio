@@ -103,57 +103,6 @@
       lines[0].querySelector('.cv-name-typed').classList.add('is-typing');
       window.setTimeout(typeNext, 180);
     };
-    const setupVantaHero = async () => {
-      const hero = content.querySelector('.cv-hero');
-      if (!hero || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches || !window.WebGLRenderingContext) return;
-
-      const loadScript = (src, ready) => new Promise((resolve, reject) => {
-        if (ready()) return resolve();
-        const script = document.createElement('script');
-        script.src = src;
-        script.async = true;
-        script.onload = resolve;
-        script.onerror = reject;
-        document.head.append(script);
-      });
-
-      try {
-        await loadScript('https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js', () => Boolean(window.THREE));
-        await loadScript('https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.net.min.js', () => Boolean(window.VANTA?.NET));
-        if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
-
-        const getAccent = () => {
-          const hex = getComputedStyle(hero).getPropertyValue('--accent').trim().replace('#', '');
-          return Number.parseInt(hex.length === 3 ? hex.split('').map((part) => part + part).join('') : hex, 16) || 0x71877b;
-        };
-        const effect = window.VANTA.NET({
-          el: hero,
-          THREE: window.THREE,
-          mouseControls: false,
-          touchControls: false,
-          gyroControls: false,
-          color: getAccent(),
-          backgroundColor: 0x151918,
-          backgroundAlpha: 0,
-          points: 7,
-          maxDistance: 17,
-          spacing: 22,
-          showDots: false,
-          scale: 0.8,
-          scaleMobile: 0.6,
-        });
-        hero.querySelector('canvas')?.setAttribute('aria-hidden', 'true');
-
-        const themeObserver = new MutationObserver(() => effect.setOptions({ color: getAccent() }));
-        themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
-        window.addEventListener('pagehide', () => {
-          themeObserver.disconnect();
-          effect.destroy();
-        }, { once: true });
-      } catch {
-        // Keep the static hero intact if WebGL or the Vanta CDN is unavailable.
-      }
-    };
     const setupPlatformMarquee = () => {
       const marquee = content.querySelector('.cv-platform-marquee');
       const track = marquee?.querySelector('.cv-platform-track');
@@ -318,7 +267,6 @@
       </section>`;
 
     setupNameTyping();
-    setupVantaHero();
     setupPlatformMarquee();
     const footer = document.querySelector('.cv-footer>span');
     if (footer) footer.textContent = data.footer;
