@@ -4,6 +4,25 @@
 .cv-name-typed { position: absolute; inset-block-start: 0; inset-inline-start: 0; white-space: pre; }
 .cv-name-typed.is-typing { border-inline-end: 2px solid var(--accent); animation: cv-name-caret 620ms steps(1, end) infinite; }
 @keyframes cv-name-caret { 50% { border-color: transparent; } }
+.cv-hero { position: relative; isolation: isolate; }
+.cv-hero-motifs { position: absolute; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; }
+.cv-hero-copy, .cv-photo { position: relative; z-index: 1; }
+.cv-hero-motif { position: absolute; width: 23px; height: 23px; color: var(--accent); opacity: .22; animation: cv-motif-drift 14s ease-in-out infinite alternate; }
+.cv-hero-motif svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: .8; }
+.cv-hero-motif:nth-child(1) { top: 12%; left: 7%; }
+.cv-hero-motif:nth-child(2) { top: 28%; left: 48%; width: 16px; height: 16px; animation-delay: -6s; }
+.cv-hero-motif:nth-child(3) { top: 72%; left: 16%; animation-delay: -3s; }
+.cv-hero-motif:nth-child(4) { top: 17%; left: 78%; width: 18px; height: 18px; animation-delay: -9s; }
+.cv-hero-motif:nth-child(5) { top: 84%; left: 57%; animation-delay: -5s; }
+.cv-hero-motif:nth-child(6) { top: 48%; left: 91%; width: 15px; height: 15px; animation-delay: -11s; }
+.cv-hero-motif:nth-child(7) { top: 63%; left: 39%; width: 18px; height: 18px; animation-delay: -8s; }
+.cv-hero-motif:nth-child(8) { top: 7%; left: 59%; animation-delay: -2s; }
+.cv-hero-motif:nth-child(9) { top: 91%; left: 82%; width: 16px; height: 16px; animation-delay: -7s; }
+.cv-hero-motif:nth-child(3n) { width: 7px; height: 7px; border: 1px solid currentColor; border-radius: 50%; }
+.cv-hero-motif:nth-child(3n) svg { display: none; }
+@keyframes cv-motif-drift { from { transform: translate3d(0, 8px, 0) rotate(-12deg); opacity: .12; } to { transform: translate3d(12px, -20px, 0) rotate(18deg); opacity: .32; } }
+@media (max-width: 800px) { .cv-hero-copy > * { position: relative; z-index: 1; } .cv-hero-motif:nth-child(n+6) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .cv-hero-motif { animation: none; opacity: .2; } }
 .cv-header { gap: 18px; }
 .cv-header nav { flex: 1; justify-content: center; min-width: 0; gap: clamp(12px, 2vw, 22px); }
 .cv-header nav a:focus-visible,

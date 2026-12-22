@@ -144,6 +144,7 @@
 
     content.innerHTML = `
       <section class="cv-hero" id="profile">
+        <div class="cv-hero-motifs" aria-hidden="true">${Array.from({ length: 9 }, () => '<span class="cv-hero-motif"><svg viewBox="0 0 20 20"><path d="M4 4h12M4 4l6 12M16 4l-6 12"/><circle cx="4" cy="4" r="2"/><circle cx="16" cy="4" r="2"/><circle cx="10" cy="16" r="2"/></svg></span>').join('')}</div>
         <div class="cv-hero-copy">
           <p class="cv-eyebrow">${t(data.hero.eyebrow)}</p>
           <h1><span class="cv-name-line"><span class="cv-name-reserve" aria-hidden="true">${t(data.hero.firstName)}</span><span class="cv-name-typed" aria-hidden="true"></span></span><br><em><span class="cv-name-line"><span class="cv-name-reserve" aria-hidden="true">${t(data.hero.lastName)}</span><span class="cv-name-typed" aria-hidden="true"></span></span></em></h1>
